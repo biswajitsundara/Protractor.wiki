@@ -36,3 +36,7 @@
 * Type Script is the super set of Java Script. Means It has all the features from Java Script and more.
 * Open command prompt and type `npm install -g typescript` to install type script
 * Use the command `tsc helloworld.ts` to compile/generate the java script file out of type script.
+
+## 7. UnInstall Protractor
+Incase you want to uninstall protractor then use the command `npm uninstall protractor`
+<br>npm uninstall is the command to uninstall any node package.
