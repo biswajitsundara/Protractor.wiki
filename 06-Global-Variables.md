@@ -1,4 +1,4 @@
-When we talk about automating the web application. There are basically two initial steps start the browser and locate the element before performing any action. Protractor API has made `browser` and `element` objects as global and its directly imported to the `spec` file.
+When we talk about automating the web application. There are basically two initial steps start the browser and get the element before performing any action. Protractor API has made these as global variables and are directly imported to the `spec` file.
 
 ## Browser
 * `browser` is a global variable in Protractor API
