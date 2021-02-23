@@ -20,4 +20,5 @@ When we talk about automating the web application. There are basically two initi
 * <b>Example:</b> `element(by.id('uname'))` 
 
 
-<br><br>Reference: https://www.protractortest.org/#/api-overview
+<br><br>Reference
+<br>https://www.protractortest.org/#/api-overview
