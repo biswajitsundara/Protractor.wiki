@@ -24,3 +24,6 @@ describe('Protractor Practice Project', function () {
     });
 });
 </pre>
+
+<br><br>Reference
+<br>https://jasmine.github.io/2.0/introduction
