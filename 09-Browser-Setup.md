@@ -45,6 +45,28 @@ Protractor can directly test in chrome/firefox without using selenium server. Us
 * Where as `directConnect: true` will run tests only on the local installation of FireFox and Chrome. It will run the test on the same machine where test codebase exist.
 * Best practice is to use selenium server
 
+## Testing Non Angular
+As we know using protractor we can also test non angular web pages. Basically when protractor starts the browser it waits for the angular component to be loaded. If we use any non angular website then there won't be any angular component and it will error out with this error
+<pre>
+Message:
+    Failed: Angular could not be found on the page https://www.google.com/. 
+    If this is not an Angular application, you may need to turn off waiting for Angular.
+</pre> 
+The error message suggests the solution, we need to disable the waiting for angular components by using `browser.waitForAngularEnabled(false); `
+<pre>
+const { element, browser } = require("protractor");
+
+describe('Protractor Practice Project', function () {
+    it('Testing Non Angular WebPages', function () {
+        browser.waitForAngularEnabled(false);
+        browser.get('https://www.google.com/');
+        element(by.css('input[name="q"]')).sendKeys("Biswajit");
+    });
+});
+</pre>
+As a best practice don't mix non angular and angular pages.
+
 <br><br>Reference
 <br>https://www.protractortest.org/#/browser-setup
 <br>https://www.protractortest.org/#/server-setup
+<br>https://www.protractortest.org/#/timeouts
