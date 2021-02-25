@@ -37,5 +37,14 @@ capabilities: {
  }
 </pre>
 
+## Direct Connect
+Protractor can directly test in chrome/firefox without using selenium server. Use `directConnect: true` in `conf.js` file.
+* Only chrome and firefox browser can be used with this option, for other browsers it will error out
+* The main reason for using this option is `speed`
+* Running the tests using selenium server allows us to run in remote machines using the ip address and port numbers also in different browser/browser versions.
+* Where as `directConnect: true` will run tests only on the local installation of FireFox and Chrome. It will run the test on the same machine where test codebase exist.
+* Best practice is to use selenium server
+
 <br><br>Reference
 <br>https://www.protractortest.org/#/browser-setup
+<br>https://www.protractortest.org/#/server-setup
