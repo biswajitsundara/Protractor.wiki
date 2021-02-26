@@ -39,4 +39,5 @@
 
 ## 7. UnInstall Protractor
 Incase you want to uninstall protractor then use the command `npm uninstall protractor`
-<br>npm uninstall is the command to uninstall any node package.
+* npm uninstall is the command to uninstall any node package.
+* To uninstall the globally installed software use `npm uninstall -g protractor` 
