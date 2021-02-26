@@ -28,7 +28,7 @@
 
 ## 5. Update WebDriver Manager
 * The install protractor command also installs the `webdriver-manager``
-* Check the path `C:\Users\Biswajit\AppData\Roaming\npm\node_modules\protractor\node_modules\webdriver-manager``
+* Check the path `C:\Users\Biswajit\AppData\Roaming\npm\node_modules\protractor\node_modules\webdriver-manager`
 * Open command prompt and type `webdriver-manager update` to refresh with latest updates`
 * This package is responsible for supplying browser drivers/ all selenium webdriver functionalities.`
 
@@ -41,3 +41,8 @@
 Incase you want to uninstall protractor then use the command `npm uninstall protractor`
 * npm uninstall is the command to uninstall any node package.
 * To uninstall the globally installed software use `npm uninstall -g protractor` 
+
+## 8. Best Practice
+* Best practice is to install all the softwares at the project level (not global)
+* Initiate a `package.json` in your node project
+* Add dependencies and do `npm install` 
