@@ -1,4 +1,4 @@
-Protractor scripts are developed in Java Script and Type Script and both languages are asynchronous in nature and that brings a challenge in automation. <br>Refer [Java Script Promise](https://github.com/biswajitsundara/JavaScript/wiki/14-Promise-Handling)
+Protractor scripts are developed in Java Script and Type Script and both languages are asynchronous in nature and that brings a challenge in automation. Refer [Java Script Promise](https://github.com/biswajitsundara/JavaScript/wiki/14-Promise-Handling)
 
 ## Promise Handling in Protractor
 * **SELENIUM_PROMISE_MANAGER: false** is the switch to enable/disable the control flow(promise) implemented by Protractor. Before ES6, Javascript had not supplied native promise API and protractor implemented the promise and promise management (called control flow) by itself. This is out dated now and we should not use it.
